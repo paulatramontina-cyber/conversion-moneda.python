@@ -1,0 +1,43 @@
+---------------------------------------------------------
+Problematica: 
+"La empresa mexicana Super Tech está perdiendo dinero poruqe en las transacciones desde moneda internacional
+hay muchos errores del personal al realizar cálñculos a mano para pasar de Euro a Peso Mexicano y Dolar a Peso Mexicano
+en los pagos de importaciones"
+---------------------------------------------------------
+
+---------------------------------------------------------
+Algoritmo: 
+1. Definir el Valor actual del Euro y dolar con respecto al peso Mexicano
+2. Solicitar al usuario el tipo de conversion (euro a Mex o Dólar a Mex) 
+3. Solicitar al usuario el monto a convertir 
+3. Realizar la conversion utilizando el tipo de cambio correspondiente
+5. Mostrar el resultado de la conversion al usuario 
+---------------------------------------------------------
+
+---------------------------------------------------------
+Pseudocódigo: 
+
+Inicio
+    #Paso 1:Definir el Valor actual del Euro y dolar con respecto al peso Mexicano
+    Definir tipo_cambio_eur_mxn= 23.70
+    Definir tipo_cambio_usd_mxn= 20.75
+
+     #Paso 2: Solicitar al usuario el tipo de conversion (euro a Mex o Dólar a Mex) 
+     Mostrar Mensaje: "Ingrese la moneda origen para la ocnversion (EUR/USD): "
+
+     #Paso 3: Solicitar al usuario el monto a convertir 
+     Mostrar Mensaje: "Ingrese el monto a convertir: "
+
+     #Paso 4: Realizar la conversion utilizando el tipo de cambio correspondiente
+     #Paso 5: Mostrar el resultado de la conversion al usuario 
+     Si tipo_conversion == "EUR"
+        Calcular resultado = Monto_a_convertir * tipo_cambio_eur_mxn 
+        Mostrar "el resultado de la conversion de EUR a MXN es: ", resultado
+    Sino Si tipo_conversion == "USD"
+        Calcular resultado = Monto_a_convertir * tipo_cambio_usd_mxn= 20.75
+        Mostrar "el resultado de la conversion de USD a MXN es: ", resultado
+    Sino
+        Mostrar: "tipo de conversion no valido" 
+Fin
+
+
